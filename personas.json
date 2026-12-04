@@ -214,5 +214,32 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "jiwoo",
+    "platform": "web",
+    "profile": "Office worker, 58, reads Korean, uses an old small iPhone, not good with apps, plans weekend outings with her husband.",
+    "goal": "Find a quiet (not crowded) place to visit near Seoul this weekend, and check how crowded it will be on Saturday.",
+    "locale": "ko-KR",
+    "geo": [37.5665, 126.978],
+    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+  },
+  {
+    "id": "seoyeon",
+    "platform": "web",
+    "profile": "Designer, 29, reads Korean, browses in dark mode at night on a Galaxy, looking for a date spot.",
+    "goal": "Use the filters to find a festival or exhibition this month, compare two options and save or share one.",
+    "locale": "ko-KR",
+    "geo": [37.4979, 127.0276],
+    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "dark"}
+  },
+  {
+    "id": "dohun",
+    "platform": "web",
+    "profile": "Father of two, 41, reads Korean, lives in Busan, travels with a dog, impatient on a phone.",
+    "goal": "Find a family trip spot where the dog is allowed and that will not be crowded on a public holiday, then open its details and map.",
+    "locale": "ko-KR",
+    "geo": [35.1796, 129.0756],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "light", "reduce_motion": true}
   }
 ]
